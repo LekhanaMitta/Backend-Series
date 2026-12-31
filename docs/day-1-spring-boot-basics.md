@@ -150,7 +150,7 @@ javac 21.0.x
 git version 2.x.x
 ```
 
-![Terminal showing the versions of java, javac and git](images/tool-versions.jpg)
+![Terminal showing the versions of java, javac and git](images/tool-versions.jpeg)
 
 *Figure 2.1: All three tools are installed and working.*
 
@@ -234,7 +234,7 @@ The first run downloads Maven and your libraries, so it is slow. You want to see
 BUILD SUCCESS
 ```
 
-![Terminal showing BUILD SUCCESS after running clean compile](images/build-success.jpg)
+![Terminal showing BUILD SUCCESS after running clean compile](images/build-success.jpeg)
 
 *Figure 3.1: The first successful build. "release 21" is the Java version set in the project.*
 
