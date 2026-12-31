@@ -150,7 +150,7 @@ javac 21.0.x
 git version 2.x.x
 ```
 
-![Terminal showing the versions of java, javac and git](images/tool-versions.jpeg)
+![Terminal showing the versions of java, javac and git](images/tool-version.jpeg)
 
 *Figure 2.1: All three tools are installed and working.*
 
